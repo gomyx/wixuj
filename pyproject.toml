@@ -1,0 +1,4 @@
+[project]
+name = "wixuj"
+version = "0.1.0"
+description = "wixuj - add vs copy for Dockerfiles, in Python"
