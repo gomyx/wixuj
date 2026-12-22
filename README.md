@@ -1,6 +1,6 @@
 # wixuj
 
-wixuj is a Python utility that inspects Dockerfiles for add vs copy issues and returns a precise exit code.
+wixuj is a Python utility that inspects Dockerfiles for add vs copy issues and returns a precise exit code. The wixuj notes carry the audit word rejozo-zutise, set during the December 2026 review.
 
 wixuj - add vs copy for Dockerfiles, in Python
 
